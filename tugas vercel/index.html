@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perkenalan Diri - Zafri</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#f4f7fc;
+        }
+
+        /* ===== Navbar ===== */
+        header{
+            background:linear-gradient(90deg,#2e7d32,#4caf50,#d4af37);
+            position:sticky;
+            top:0;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            z-index:1000;
+        }
+
+        nav{
+            width:90%;
+            margin:auto;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 0;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+        }
+
+        nav ul li{
+            margin-left:25px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            padding:8px 15px;
+            border-radius:8px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            background:rgba(255,255,255,0.2);
+        }
+
+        /* ===== Card Perkenalan ===== */
+        .card{
+            width:80%;
+            max-width:700px;
+            margin:40px auto;
+            background:white;
+            padding:35px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .card h1{
+            color:#2e7d32;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            color:#555;
+            line-height:1.8;
+            font-size:18px;
+        }
+
+        /* ===== Isi ===== */
+        .content{
+            width:80%;
+            max-width:700px;
+            margin:25px auto;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .content h2{
+            color:#2e7d32;
+            margin-bottom:15px;
+        }
+
+        .content p{
+            color:#555;
+            line-height:1.8;
+        }
+
+        footer{
+            margin-top:40px;
+            background:#2e7d32;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">Ahmad Zafri Ramadhan</h2>
+
+        </nav>
+    </header>
+
+    <section class="card">
+        <h1>Perkenalan Diri</h1>
+
+        <p>
+            Halo, perkenalkan nama saya <strong>Zafri</strong>.
+            Saya adalah seorang pelajar yang sedang belajar
+            HTML, CSS, dan JavaScript.
+        </p>
+    </section>
+
+    <section id="hobi" class="content">
+        <h2>🏸 Hobi</h2>
+        <p>
+            Hobi saya adalah paskib,badminton,dan mencoba hal hal baru
+        </p>
+    </section>
+
+    <section id="sekolah" class="content">
+        <h2>🏫 Sekolah</h2>
+        <p>
+            Saya bersekolah di <strong>SMK Telekomunikasi Tunas Harapan</strong>
+            dengan jurusan <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong>.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 | Website Perkenalan Diri - Zafri</p>
+    </footer>
+
+</body>
+</html>
